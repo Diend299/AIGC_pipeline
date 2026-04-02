@@ -1,0 +1,5 @@
+# 忽略 game_assets 下所有图片/资产
+game_assets/**
+uploads/**
+_pycache__/**
+*.log
